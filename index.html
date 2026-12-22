@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10291d">
+  <title>Christmas Food & Gift Wheel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="snow" id="snow"></div>
+
+  <header class="header">
+    <div class="brand">🎄 CHRISTMAS MAGIC</div>
+    <div class="year">HOLIDAY EDITION 2026</div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="eyebrow">THE FESTIVE SEASON IS HERE</div>
+      <h1>Christmas <span>Lucky Wheel</span></h1>
+      <p>Spin the wheel and discover your next Christmas treat or gift</p>
+    </section>
+
+    <section class="game">
+
+      <div class="wheel-area">
+
+        <div class="wheel-label">YOUR CHRISTMAS SURPRISE</div>
+
+        <div class="wheel-frame">
+          <div class="pointer"></div>
+          <canvas id="wheel" width="700" height="700"></canvas>
+          <div class="wheel-center">
+            <span>🎄</span>
+            <small>SPIN</small>
+          </div>
+        </div>
+
+        <button id="spinButton" class="spin-button">
+          🎁 SPIN THE WHEEL
+        </button>
+
+        <p class="hint">One spin could change your Christmas shopping list</p>
+
+      </div>
+
+      <aside class="side-panel">
+
+        <div class="panel-heading">
+          <span>🎅</span>
+          <div>
+            <h2>Christmas choices</h2>
+            <p>What will you get?</p>
+          </div>
+        </div>
+
+        <div class="category-buttons">
+          <button class="category active" data-category="all">All surprises</button>
+          <button class="category" data-category="food">Food only</button>
+          <button class="category" data-category="gift">Gifts only</button>
+        </div>
+
+        <div class="item-list" id="itemList"></div>
+
+        <div class="shopping-count">
+          <span>YOUR SHOPPING LIST</span>
+          <strong id="shoppingCount">0 items</strong>
+        </div>
+
+        <div class="shopping-items" id="shoppingItems">
+          Nothing selected yet
+        </div>
+
+        <button id="resetButton" class="reset-button">
+          Clear shopping list
+        </button>
+
+      </aside>
+
+    </section>
+
+    <section class="bottom-message">
+      <div>✨</div>
+      <p>Christmas is not just about what you buy</p>
+      <h2>It's about the joy you share</h2>
+      <div>🎄 🎁 ❤️</div>
+    </section>
+
+  </main>
+
+  <!-- Result popup -->
+
+  <div class="modal hidden" id="resultModal">
+    <div class="modal-card">
+
+      <button class="close-button" id="closeModal">×</button>
+
+      <div class="result-decoration">🎅 🎁 🎄</div>
+
+      <div class="result-label">YOUR CHRISTMAS SURPRISE IS</div>
+
+      <div class="result-emoji" id="resultEmoji">🎂</div>
+
+      <h2 id="resultName">Christmas Cake</h2>
+
+      <p id="resultDescription">
+        A delicious Christmas treat
+      </p>
+
+      <div class="question">
+        Would you buy this for Christmas?
+      </div>
+
+      <div class="answer-buttons">
+        <button id="yesButton" class="yes-button">YES, ADD IT!</button>
+        <button id="noButton" class="no-button">MAYBE NEXT TIME</button>
+      </div>
+
+      <p class="response" id="response"></p>
+
+      <button id="spinAgain" class="again-button">
+        SPIN AGAIN ↻
+      </button>
+
+    </div>
+  </div>
+
+  <footer>
+    Made with ❤️ for Christmas 2026
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
